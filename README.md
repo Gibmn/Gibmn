@@ -1,6 +1,8 @@
 # Gibmn
 
 Just a random linux user who will di* someday
+
+
 [![Helix](https://img.shields.io/badge/Helix-706bc8?logo=helix&logoColor=fff)](#)
 [![Nix](https://img.shields.io/badge/Nix-5277C3.svg?&logo=NixOS&logoColor=white)](#)
 [![NixOS](https://img.shields.io/badge/NixOS-5277C3?logo=nixos&logoColor=fff)](#)
