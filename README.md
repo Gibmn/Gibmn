@@ -1,4 +1,4 @@
-# Gibmn
+# Morgan
 
 Hi i'm Morgan, i like technology and inovation, and i'm learning some new things
 
